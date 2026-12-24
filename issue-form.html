@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report an issue | NeighbourNest</title>
+  <link rel="stylesheet" href="tanjim.css">
+  <script src="shared/data.js" defer></script>
+  <script src="shared/common.js" defer></script>
+  <script src="issue-form.js" defer></script>
+</head>
+<body data-page="issue-form" data-module="TANJIM">
+<div class="app-shell">
+  <p class="demo-notice">Interactive frontend demo · Sample data only · TANJIM module</p>
+  <header class="topbar">
+    <a class="brand" href="index.html">Neighbour<span>Nest</span></a>
+    <span class="community">Greenview Community</span>
+    <span class="user">Resident</span>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="events.html">Events</a>
+        <a class="nav-link active" href="issues.html" aria-current="page">Community Pulse</a>
+        <a class="nav-link" href="admin-issues.html">Issue management</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <span>Greenview, Dhaka</span>
+        <a href="index.html">Module home</a>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="page-title">
+        <h1>Report a community issue</h1>
+        <p class="muted">Share the location and a clear description of the problem.</p>
+      </header>
+      <section class="panel form-panel">
+        <form id="issueForm" novalidate>
+          <div class="form-group">
+            <label for="title">Issue title</label>
+            <input id="title" type="text" placeholder="e.g. Broken light near the gate" aria-describedby="titleError">
+            <span class="error" id="titleError" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" aria-describedby="categoryError">
+              <option value="">Select category</option>
+              <option>Lighting</option>
+              <option>Water</option>
+              <option>Waste</option>
+              <option>Other</option>
+            </select>
+            <span class="error" id="categoryError" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="location">Location</label>
+            <input id="location" type="text" placeholder="Building or common area" aria-describedby="locationError">
+            <span class="error" id="locationError" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="description">Description</label>
+            <textarea id="description" placeholder="Describe the problem clearly." aria-describedby="descriptionError"></textarea>
+            <span class="error" id="descriptionError" aria-live="polite"></span>
+          </div>
+          <div class="actions">
+            <button class="btn" type="submit">Submit report</button>
+            <a class="btn secondary" href="issues.html">Cancel</a>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
