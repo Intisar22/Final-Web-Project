@@ -673,3 +673,7 @@ input:focus, textarea:focus, select:focus {
 :where(body[data-page="issue-edit"]) #issueEditor h2 {
   margin-bottom: 16px;
 }
+
+[hidden]{display:none!important}
+.remember input{width:auto;height:auto}
+.panel,p,h2,.user{overflow-wrap:anywhere}
